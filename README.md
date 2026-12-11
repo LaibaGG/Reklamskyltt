@@ -1,6 +1,6 @@
 # Digital Reklamskylt (C++)
 
-Ett objektorienterat C++-program som simulerar en digital reklamskylt där olika kunder visas baserat på hur mycket de har betalat (viktat urval), utan att samma kund någonsin visas två gånger i följd.
+Ett objektorienterat C++ program som simulerar en digital reklamskylt där olika kunder visas baserat på hur mycket de har betalat (viktat urval), utan att samma kund någonsin visas två gånger i följd.
 
 ## Bygginstruktion
 
